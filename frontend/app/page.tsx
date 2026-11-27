@@ -26,7 +26,7 @@ export default function Home() {
         Hoopsmith
       </h1>
       <p className="mb-8 mt-1 text-zinc-500 dark:text-zinc-400">
-        2025-26 season · per-game stats
+        2026-27 season · per-game stats
       </p>
       <Suspense
         fallback={<p className="text-zinc-500 dark:text-zinc-400">Loading players…</p>}

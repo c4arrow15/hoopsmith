@@ -1,7 +1,7 @@
 from app.models import Player
 
 p = Player(
-    id=1, season="2025-26", name="Test", team="PHX", position="PG",
+    id=1, name="Test", team="PHX", position="PG",
     games_played=70, pts=1687, reb=315, ast=574, stl=98, blk=21, tov=217,
     three_pm=224, fgm=602, fga=1302, ftm=259, fta=294
 )

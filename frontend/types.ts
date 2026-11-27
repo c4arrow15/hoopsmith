@@ -1,6 +1,5 @@
 export type Player = {
   id: number;
-  season: string;
   name: string;
   age: number | null;
   team: string;

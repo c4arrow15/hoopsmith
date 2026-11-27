@@ -3,7 +3,6 @@ from pydantic import BaseModel, computed_field
 
 class Player(BaseModel):
     id: int
-    season: str
     name: str
     age: int | None = None
     team: str

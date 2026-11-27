@@ -13,6 +13,7 @@ source: PlayerSource = MockPlayerSource()
 def health():
     return {"status": "ok"}
 
+
 @app.get("/api/players/{player_id}", response_model=Player)
 def get_player(player_id: int):
 

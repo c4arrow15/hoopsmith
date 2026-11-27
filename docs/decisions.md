@@ -9,8 +9,6 @@ Every per-game value needs a computed field, and the API response is larger.
 ## Shooting percentages are 0-100
 FG% and FT% are computed from made and attempted shots on a 0-100 scale, so any data source that reports fractions needs a conversion in its mapping step.
 
-## Stats are keyed by player id plus season
-A player keeps one id across seasons, and each season's stats are a separate row keyed by id plus season, so last season's and this season's numbers can sit side by side without overwriting each other.
 
 ## Age is optional
 Not every stats source provides age and it doesn't affect category rankings, so it defaults to null and nothing breaks without it.
