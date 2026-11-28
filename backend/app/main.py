@@ -1,13 +1,13 @@
 from fastapi import FastAPI, HTTPException
 
 from .models import Player
-from .sources import MockPlayerSource, PlayerSource
+from .sources import MockPlayerSource, PostgresPlayerSource, PlayerSource
 
 
 app = FastAPI(title = "HoopsmithAPI")
 
 
-source: PlayerSource = MockPlayerSource()
+source: PlayerSource = PostgresPlayerSource()
 
 @app.get("/api/health")
 def health():
